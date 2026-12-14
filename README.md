@@ -1,5 +1,7 @@
 # X Auto Publisher — نظام النشر المالي المجاني
 
+[English documentation](docs/README.en.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
+
 نظام نشر آلي لحساب X عبر **GitHub Actions + Buffer Free**. يعتمد على مفتاح Buffer الموجود في GitHub Secrets؛ **لا يحتاج OpenAI API أو أي اشتراك توليد محتوى مدفوع**.
 
 ## المواعيد بتوقيت الرياض
